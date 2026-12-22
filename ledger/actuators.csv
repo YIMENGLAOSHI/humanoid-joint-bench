@@ -1,0 +1,9 @@
+id,vendor,product,claim_type,peak_torque_nm,mass_kg,scope_declared,claim_density,evidence,source,date,notes
+H-01,行业宣称,人形关节力矩密度 > 100 Nm/kg,density,,,,100,E0,厂商各自声称不同（brief 主张 5）,2026-12-16,无统一独立测试；口径未声明 -> 跨口径不可比
+H-02,宇树科技,Dex5 灵巧手（20 自由度/94 触觉传感器）,other,,,,,E2,宇树 IPO 问询函 + 官方产品页,2026-07-10,自由度/触觉数可核（E2）；力矩密度未披露
+H-03,宇树科技,灵巧手外购（因时 1720 万元/强脑 68.19 万元）,other,,,,,E2,宇树 IPO 保荐书 2025Q1-Q3 采购明细,2026-07-10,外购+自研并存；采购额可核
+H-04,Tesla,Optimus 灵巧手量产（整机 <= $5k）,other,,,,,E0,未找到,2026-12-16,量产与价格均无权威口径 -> E0
+H-05,星海图,端到端模型 23 自由度全身控制,other,,,,,E1,新华网 2025-08-12 公开演示,2025-08-12,演示=宣传层；可复现工件未开源
+H-06,合成对照A,演示设备 A（口径翻转实验）,synth,12.0,0.30,SCOPE_MOTOR,40.0,E4,本仓 tools/torque_density_audit.py flip_demo,2026-12-22,J3 排名翻转演示构造体
+H-07,合成对照B,演示设备 B（口径翻转实验）,synth,15.0,1.00,SCOPE_MODULE,15.0,E4,本仓 tools/torque_density_audit.py flip_demo,2026-12-22,J3 排名翻转演示构造体
+H-08,绿的谐波,谐波减速器力矩密度,density,,,,,E1,公开产品页,2026-12-16,减速器单体口径（非关节模组）；与整机关节口径不可混比
